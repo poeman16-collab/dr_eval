@@ -1,0 +1,662 @@
+===STANDARD_FORMAT_START===
+
+InvoiceID: INV-0001
+DateOfService: 2026-04-12
+BillingDate: 2026-04-15
+PatientName: John A. Doe
+PatientID: P-10001
+DOB: 1980-06-15
+Provider: Northside Family Clinic
+Dr. Laura M. Benson, MD
+ProviderNPI: 1234567890
+Facility: Northside Outpatient Center
+
+Procedures:
+- CPT: 99213 | Office/outpatient visit, established patient, 15 minutes
+  ICD10: Z00.00 | Encounter for general adult medical examination without abnormal findings
+  Qty: 1
+  BilledAmount: 120.00
+  AllowedAmount: 95.00
+  InsurancePayment: 76.00
+  Adjustment: 19.00
+  PatientResponsibility: 19.00 (copay)
+
+- CPT: 87070 | Culture, bacterial; any other source except urine, blood, or stool
+  ICD10: R68.89 | Other general symptoms and signs
+  Qty: 1
+  BilledAmount: 45.00
+  AllowedAmount: 35.00
+  InsurancePayment: 28.00
+  Adjustment: 7.00
+  PatientResponsibility: 7.00
+
+Totals:
+  Billed: 165.00
+  Allowed: 130.00
+  InsurancePaid: 104.00
+  Adjustments: 26.00
+  PatientDue: 26.00
+
+---
+
+InvoiceID: INV-0002
+DateOfService: 2026-03-28
+BillingDate: 2026-04-02
+PatientName: Maria L. Sanchez
+PatientID: P-10002
+DOB: 1992-11-03
+Provider: Lakeside Radiology
+Doctor: Dr. Steven K. Park, MD
+ProviderNPI: 9876543210
+Facility: Lakeside Imaging Center
+
+Procedures:
+- CPT: 71020 | Chest x-ray, 2 views
+  ICD10: J98.4 | Other disorders of lung
+  Qty: 1
+  BilledAmount: 150.00
+  AllowedAmount: 110.00
+  InsurancePayment: 88.00
+  Adjustment: 22.00
+  PatientResponsibility: 22.00
+
+- CPT: 73030 | Shoulder x-ray, complete
+  ICD10: M75.100 | Unspecified rotator cuff tear
+  Qty: 1
+  BilledAmount: 95.00
+  AllowedAmount: 70.00
+  InsurancePayment: 56.00
+  Adjustment: 14.00
+  PatientResponsibility: 14.00
+
+Totals:
+  Billed: 245.00
+  Allowed: 180.00
+  InsurancePaid: 144.00
+  Adjustments: 36.00
+  PatientDue: 36.00
+
+---
+
+InvoiceID: INV-0003
+DateOfService: 2026-02-10
+BillingDate: 2026-02-15
+PatientName: Samuel T. Kim
+PatientID: P-10003
+DOB: 1975-01-22
+Provider: Central Surgical Associates
+Doctor: Dr. Michelle A. Torres, MD
+ProviderNPI: 5554443332
+Facility: Central Ambulatory Surgery Center
+
+Procedures:
+- CPT: 27447 | Arthroplasty, knee, condyle and plateau; medial AND lateral compartments with or without patella
+  ICD10: M17.11 | Unilateral primary osteoarthritis, right knee
+  Qty: 1
+  BilledAmount: 12000.00
+  AllowedAmount: 8500.00
+  InsurancePayment: 6800.00
+  Adjustment: 1700.00
+  PatientResponsibility: 800.00 (deductible + coinsurance)
+
+- CPT: 67514 | Injection procedure (example ancillary procedure)
+  ICD10: M17.11
+  Qty: 1
+  BilledAmount: 150.00
+  AllowedAmount: 110.00
+  InsurancePayment: 88.00
+  Adjustment: 22.00
+  PatientResponsibility: 22.00
+
+Totals:
+  Billed: 12150.00
+  Allowed: 8610.00
+  InsurancePaid: 6888.00
+  Adjustments: 1722.00
+  PatientDue: 822.00
+
+---
+
+InvoiceID: INV-0004
+DateOfService: 2026-04-18
+BillingDate: 2026-04-20
+PatientName: Olivia M. Park
+PatientID: P-10004
+DOB: 1988-09-02
+Provider: Westside Pediatrics
+Doctor: Dr. Karen L. Nguyen, MD
+ProviderNPI: 1029384756
+Facility: Westside Clinic
+
+Procedures:
+- CPT: 99396 | Periodic comprehensive preventive medicine reevaluation
+  ICD10: Z00.129 | Encounter for routine child health examination
+  Qty: 1
+  BilledAmount: 200.00
+  AllowedAmount: 150.00
+  InsurancePayment: 120.00
+  Adjustment: 30.00
+  PatientResponsibility: 30.00
+
+Totals:
+  Billed: 200.00
+  Allowed: 150.00
+  InsurancePaid: 120.00
+  Adjustments: 30.00
+  PatientDue: 30.00
+
+---
+
+InvoiceID: INV-0005
+DateOfService: 2026-04-05
+BillingDate: 2026-04-09
+PatientName: Kevin B. O'Neill
+PatientID: P-10005
+DOB: 1965-07-30
+Provider: Downtown Cardiology
+Doctor: Dr. Anthony R. Delgado, MD
+ProviderNPI: 1112223334
+Facility: Downtown Heart Center
+
+Procedures:
+- CPT: 93000 | Electrocardiogram, routine ECG with at least 12 leads
+  ICD10: I10 | Essential (primary) hypertension
+  Qty: 1
+  BilledAmount: 50.00
+  AllowedAmount: 40.00
+  InsurancePayment: 32.00
+  Adjustment: 8.00
+  PatientResponsibility: 8.00
+
+Totals:
+  Billed: 50.00
+  Allowed: 40.00
+  InsurancePaid: 32.00
+  Adjustments: 8.00
+  PatientDue: 8.00
+
+---
+
+InvoiceID: INV-0006
+DateOfService: 2026-03-15
+BillingDate: 2026-03-20
+PatientName: Aisha R. Khan
+PatientID: P-10006
+DOB: 1998-05-11
+Provider: Uptown Women's Health
+Doctor: Dr. Priya S. Mehta, MD
+ProviderNPI: 2023344455
+Facility: Uptown Clinic
+
+Procedures:
+- CPT: 58100 | Endometrial sampling (biopsy)
+  ICD10: N92.6 | Irregular menstruation
+  Qty: 1
+  BilledAmount: 220.00
+  AllowedAmount: 165.00
+  InsurancePayment: 132.00
+  Adjustment: 33.00
+  PatientResponsibility: 33.00
+
+Totals:
+  Billed: 220.00
+  Allowed: 165.00
+  InsurancePaid: 132.00
+  Adjustments: 33.00
+  PatientDue: 33.00
+
+---
+
+InvoiceID: INV-0007
+DateOfService: 2026-03-02
+BillingDate: 2026-03-05
+PatientName: Robert H. Lee
+PatientID: P-10007
+DOB: 1958-12-12
+Provider: Midtown Neurology
+Doctor: Dr. Benjamin T. Cole, MD
+ProviderNPI: 3034455566
+Facility: Midtown Neurology Center
+
+Procedures:
+- CPT: 95816 | EEG, electroencephalogram, 1 hour
+  ICD10: G40.909 | Epilepsy, unspecified, not intractable
+  Qty: 1
+  BilledAmount: 400.00
+  AllowedAmount: 300.00
+  InsurancePayment: 240.00
+  Adjustment: 60.00
+  PatientResponsibility: 60.00
+
+Totals:
+  Billed: 400.00
+  Allowed: 300.00
+  InsurancePaid: 240.00
+  Adjustments: 60.00
+  PatientDue: 60.00
+
+---
+
+InvoiceID: INV-0008
+DateOfService: 2026-02-22
+BillingDate: 2026-03-01
+PatientName: Emily J. Rivera
+PatientID: P-10008
+DOB: 2001-04-18
+Provider: Bright Smile Dental
+Doctor: Dr. Rachel F. Kim, DDS
+ProviderNPI: 4142434445
+Facility: Bright Smile Dental Office
+
+Procedures:
+- CPT: D0120 | Periodic oral evaluation
+  ICD10: K02.9 | Dental caries, unspecified
+  Qty: 1
+  BilledAmount: 75.00
+  AllowedAmount: 60.00
+  InsurancePayment: 48.00
+  Adjustment: 12.00
+  PatientResponsibility: 12.00
+
+Totals:
+  Billed: 75.00
+  Allowed: 60.00
+  InsurancePaid: 48.00
+  Adjustments: 12.00
+  PatientDue: 12.00
+
+---
+
+InvoiceID: INV-0009
+DateOfService: 2026-01-30
+BillingDate: 2026-02-02
+PatientName: Marcus D. Brown
+PatientID: P-10009
+DOB: 1970-10-09
+Provider: Eastside Urgent Care
+Doctor: Dr. David L. Huang, MD
+ProviderNPI: 5152535456
+Facility: Eastside Urgent Care
+
+Procedures:
+- CPT: 95117 | Allergy serum injection
+  ICD10: J30.9 | Allergic rhinitis, unspecified
+  Qty: 1
+  BilledAmount: 35.00
+  AllowedAmount: 25.00
+  InsurancePayment: 20.00
+  Adjustment: 5.00
+  PatientResponsibility: 5.00
+
+Totals:
+  Billed: 35.00
+  Allowed: 25.00
+  InsurancePaid: 20.00
+  Adjustments: 5.00
+  PatientDue: 5.00
+
+---
+
+InvoiceID: INV-0010
+DateOfService: 2026-01-12
+BillingDate: 2026-01-15
+PatientName: Hannah S. Green
+PatientID: P-10010
+DOB: 1985-02-27
+Provider: Valley Physical Therapy
+Doctor: Dr. Mark W. Allen, PT, DPT
+ProviderNPI: 6162636465
+Facility: Valley PT
+
+Procedures:
+- CPT: 97110 | Therapeutic exercises to develop strength and endurance
+  ICD10: M54.5 | Low back pain
+  Qty: 2
+  BilledAmount: 120.00
+  AllowedAmount: 90.00
+  InsurancePayment: 72.00
+  Adjustment: 18.00
+  PatientResponsibility: 18.00
+
+Totals:
+  Billed: 120.00
+  Allowed: 90.00
+  InsurancePaid: 72.00
+  Adjustments: 18.00
+  PatientDue: 18.00
+
+---
+
+InvoiceID: INV-0011
+DateOfService: 2025-12-20
+BillingDate: 2026-01-02
+PatientName: Thomas G. Wright
+PatientID: P-10011
+DOB: 1949-08-05
+Provider: Northside Oncology
+Doctor: Dr. Susan E. Park, MD
+ProviderNPI: 7172737475
+Facility: Northside Cancer Center
+
+Procedures:
+- CPT: 96413 | Chemotherapy administration, IV infusion
+  ICD10: C50.919 | Malignant neoplasm of unspecified site of right female breast
+  Qty: 1
+  BilledAmount: 350.00
+  AllowedAmount: 260.00
+  InsurancePayment: 208.00
+  Adjustment: 52.00
+  PatientResponsibility: 52.00
+
+Totals:
+  Billed: 350.00
+  Allowed: 260.00
+  InsurancePaid: 208.00
+  Adjustments: 52.00
+  PatientDue: 52.00
+
+---
+
+InvoiceID: INV-0012
+DateOfService: 2025-11-11
+BillingDate: 2025-11-15
+PatientName: Zoe K. Patel
+PatientID: P-10012
+DOB: 1995-06-07
+Provider: Downtown Ophthalmology
+Doctor: Dr. Omar N. Farah, MD
+ProviderNPI: 8182838485
+Facility: Downtown Eye Care
+
+Procedures:
+- CPT: 92014 | Ophthalmological services; comprehensive, established patient
+  ICD10: H52.4 | Presbyopia
+  Qty: 1
+  BilledAmount: 150.00
+  AllowedAmount: 110.00
+  InsurancePayment: 88.00
+  Adjustment: 22.00
+  PatientResponsibility: 22.00
+
+Totals:
+  Billed: 150.00
+  Allowed: 110.00
+  InsurancePaid: 88.00
+  Adjustments: 22.00
+  PatientDue: 22.00
+
+---
+
+InvoiceID: INV-0013
+DateOfService: 2025-10-05
+BillingDate: 2025-10-10
+PatientName: Liam P. O'Brien
+PatientID: P-10013
+DOB: 2003-03-03
+Provider: Summit Orthopedics
+Doctor: Dr. Laura K. Jensen, MD
+ProviderNPI: 9192939495
+Facility: Summit Ortho Clinic
+
+Procedures:
+- CPT: 20550 | Injection(s); single tendon sheath, or ligament, or trigger point
+  ICD10: M77.9 | Enthesopathy, unspecified
+  Qty: 1
+  BilledAmount: 85.00
+  AllowedAmount: 65.00
+  InsurancePayment: 52.00
+  Adjustment: 13.00
+  PatientResponsibility: 13.00
+
+Totals:
+  Billed: 85.00
+  Allowed: 65.00
+  InsurancePaid: 52.00
+  Adjustments: 13.00
+  PatientDue: 13.00
+
+---
+
+InvoiceID: INV-0014
+DateOfService: 2025-09-18
+BillingDate: 2025-09-22
+PatientName: Grace Y. Lin
+PatientID: P-10014
+DOB: 1990-01-19
+Provider: Green Valley Labs
+Doctor: Dr. Eric M. Zhao, PhD
+ProviderNPI: 1011121314
+Facility: Green Valley Lab Services
+
+Procedures:
+- CPT: 80053 | Comprehensive metabolic panel
+  ICD10: E11.9 | Type 2 diabetes mellitus without complications
+  Qty: 1
+  BilledAmount: 60.00
+  AllowedAmount: 45.00
+  InsurancePayment: 36.00
+  Adjustment: 9.00
+  PatientResponsibility: 9.00
+
+Totals:
+  Billed: 60.00
+  Allowed: 45.00
+  InsurancePaid: 36.00
+  Adjustments: 9.00
+  PatientDue: 9.00
+
+---
+
+InvoiceID: INV-0015
+DateOfService: 2025-08-12
+BillingDate: 2025-08-18
+PatientName: Noah R. Silva
+PatientID: P-10015
+DOB: 1982-04-04
+Provider: Harbor ENT
+Doctor: Dr. Nicole A. Romero, MD
+ProviderNPI: 1516171819
+Facility: Harbor ENT Clinic
+
+Procedures:
+- CPT: 31231 | Nasal/sinus endoscopy, diagnostic
+  ICD10: J32.9 | Chronic sinusitis, unspecified
+  Qty: 1
+  BilledAmount: 275.00
+  AllowedAmount: 210.00
+  InsurancePayment: 168.00
+  Adjustment: 42.00
+  PatientResponsibility: 42.00
+
+Totals:
+  Billed: 275.00
+  Allowed: 210.00
+  InsurancePaid: 168.00
+  Adjustments: 42.00
+  PatientDue: 42.00
+
+---
+
+InvoiceID: INV-0016
+DateOfService: 2025-07-01
+BillingDate: 2025-07-06
+PatientName: Isabella N. Rossi
+PatientID: P-10016
+DOB: 2006-05-21
+Provider: Children's Allergy Center
+Doctor: Dr. Gregory P. Stone, MD
+ProviderNPI: 2021222324
+Facility: Children's Health
+
+Procedures:
+- CPT: 95004 | Percutaneous tests with allergen extracts
+  ICD10: T78.40XA | Allergy, unspecified, initial encounter
+  Qty: 1
+  BilledAmount: 60.00
+  AllowedAmount: 45.00
+  InsurancePayment: 36.00
+  Adjustment: 9.00
+  PatientResponsibility: 9.00
+
+Totals:
+  Billed: 60.00
+  Allowed: 45.00
+  InsurancePaid: 36.00
+  Adjustments: 9.00
+  PatientDue: 9.00
+
+---
+
+InvoiceID: INV-0017
+DateOfService: 2025-06-14
+BillingDate: 2025-06-18
+PatientName: Elijah V. Martinez
+PatientID: P-10017
+DOB: 1999-09-29
+Provider: Riverside Imaging
+Doctor: Dr. Angela S. Brooks, MD
+ProviderNPI: 2526272829
+Facility: Riverside Imaging Center
+
+Procedures:
+- CPT: 74177 | CT abdomen and pelvis with contrast
+  ICD10: K35.80 | Unspecified acute appendicitis
+  Qty: 1
+  BilledAmount: 1200.00
+  AllowedAmount: 900.00
+  InsurancePayment: 720.00
+  Adjustment: 180.00
+  PatientResponsibility: 180.00
+
+Totals:
+  Billed: 1200.00
+  Allowed: 900.00
+  InsurancePaid: 720.00
+  Adjustments: 180.00
+  PatientDue: 180.00
+
+---
+
+InvoiceID: INV-0018
+DateOfService: 2025-05-03
+BillingDate: 2025-05-10
+PatientName: Sophia Q. Nguyen
+PatientID: P-10018
+DOB: 1978-11-30
+Provider: Northern Dermatology
+Doctor: Dr. Fiona L. McCarthy, MD
+ProviderNPI: 3031323334
+Facility: Northern Skin Clinic
+
+Procedures:
+- CPT: 11102 | Tangential biopsy of skin lesion
+  ICD10: L82.0 | Seborrheic keratosis
+  Qty: 1
+  BilledAmount: 150.00
+  AllowedAmount: 115.00
+  InsurancePayment: 92.00
+  Adjustment: 23.00
+  PatientResponsibility: 23.00
+
+Totals:
+  Billed: 150.00
+  Allowed: 115.00
+  InsurancePaid: 92.00
+  Adjustments: 23.00
+  PatientDue: 23.00
+
+---
+
+InvoiceID: INV-0019
+DateOfService: 2025-04-20
+BillingDate: 2025-04-25
+PatientName: William J. Carter
+PatientID: P-10019
+DOB: 1960-02-02
+Provider: Harbor Endoscopy
+Doctor: Dr. Peter J. Sullivan, MD
+ProviderNPI: 3536373839
+Facility: Harbor ASC
+
+Procedures:
+- CPT: 45378 | Colonoscopy, flexible, diagnostic
+  ICD10: K57.30 | Diverticulosis of large intestine without perforation
+  Qty: 1
+  BilledAmount: 2200.00
+  AllowedAmount: 1650.00
+  InsurancePayment: 1320.00
+  Adjustment: 330.00
+  PatientResponsibility: 330.00
+
+Totals:
+  Billed: 2200.00
+  Allowed: 1650.00
+  InsurancePaid: 1320.00
+  Adjustments: 330.00
+  PatientDue: 330.00
+
+---
+
+InvoiceID: INV-0020
+DateOfService: 2025-03-01
+BillingDate: 2025-03-05
+PatientName: Ava L. Johnson
+PatientID: P-10020
+DOB: 1987-12-01
+Provider: Pediatric Urgent Care
+Doctor: Dr. Hannah R. Ortega, MD
+ProviderNPI: 4041424344
+Facility: Pediatric Urgent Care Center
+
+Procedures:
+- CPT: 96372 | Therapeutic, prophylactic, or diagnostic injection
+  ICD10: B34.9 | Viral infection, unspecified
+  Qty: 1
+  BilledAmount: 60.00
+  AllowedAmount: 45.00
+  InsurancePayment: 36.00
+  Adjustment: 9.00
+  PatientResponsibility: 9.00
+
+Totals:
+  Billed: 60.00
+  Allowed: 45.00
+  InsurancePaid: 36.00
+  Adjustments: 9.00
+  PatientDue: 9.00
+
+===STANDARD_FORMAT_END===
+
+===VARIANT_FORMATS_START===
+
+-- JSON-LINES FROM PRACTICE MANAGEMENT SYSTEM (5 records)
+{"InvoiceID":"INV-J001","Source":"PMSystem A","DateOfService":"2026-04-21","PatientName":"Ethan R. Cole","PatientID":"P-J001","DOB":"1991-07-07","Provider":"City Family Med","Doctor":"Dr. Jenna T. Morales, MD","Procedures":[{"CPT":"99214","Desc":"Office/outpatient visit, established, moderate complexity","Qty":1,"Billed":180.00,"Allowed":135.00,"InsurancePaid":108.00,"Adjustment":27.00,"PatientDue":27.00}],"Totals":{"Billed":180.00,"Allowed":135.00,"InsurancePaid":108.00,"Adjustments":27.00,"PatientDue":27.00}}
+{"InvoiceID":"INV-J002","Source":"PMSystem A","DateOfService":"2026-04-20","PatientName":"Maya F. Chen","PatientID":"P-J002","DOB":"1986-03-14","Provider":"City Family Med","Doctor":"Dr. Jenna T. Morales, MD","Procedures":[{"CPT":"81002","Desc":"Urinalysis, non-automated","Qty":1,"Billed":25.00,"Allowed":18.00,"InsurancePaid":14.40,"Adjustment":3.60,"PatientDue":3.60}],"Totals":{"Billed":25.00,"Allowed":18.00,"InsurancePaid":14.40,"Adjustments":3.60,"PatientDue":3.60}}
+{"InvoiceID":"INV-J003","Source":"PMSystem B","DateOfService":"2026-04-19","PatientName":"Noelle P. Grant","PatientID":"P-J003","DOB":"2000-12-12","Provider":"Main Street Pediatrics","Doctor":"Dr. Alan S. Brown, MD","Procedures":[{"CPT":"90791","Desc":"Psych diagnostic evaluation","Qty":1,"Billed":250.00,"Allowed":190.00,"InsurancePaid":152.00,"Adjustment":38.00,"PatientDue":38.00}],"Totals":{"Billed":250.00,"Allowed":190.00,"InsurancePaid":152.00,"Adjustments":38.00,"PatientDue":38.00}}
+{"InvoiceID":"INV-J004","Source":"PMSystem C","DateOfService":"2026-04-18","PatientName":"Lucas G. Hart","PatientID":"P-J004","DOB":"1977-09-09","Provider":"Westside ENT","Doctor":"Dr. Nina V. Kaur, MD","Procedures":[{"CPT":"31231","Desc":"Nasal/sinus endoscopy, diagnostic","Qty":1,"Billed":300.00,"Allowed":225.00,"InsurancePaid":180.00,"Adjustment":45.00,"PatientDue":45.00}],"Totals":{"Billed":300.00,"Allowed":225.00,"InsurancePaid":180.00,"Adjustments":45.00,"PatientDue":45.00}}
+{"InvoiceID":"INV-J005","Source":"PMSystem C","DateOfService":"2026-04-17","PatientName":"Ava M. Ortiz","PatientID":"P-J005","DOB":"1993-02-02","Provider":"Westside ENT","Doctor":"Dr. Nina V. Kaur, MD","Procedures":[{"CPT":"31237","Desc":"Nasal/sinus endoscopy with biopsy","Qty":1,"Billed":450.00,"Allowed":340.00,"InsurancePaid":272.00,"Adjustment":68.00,"PatientDue":68.00}],"Totals":{"Billed":450.00,"Allowed":340.00,"InsurancePaid":272.00,"Adjustments":68.00,"PatientDue":68.00}}
+
+-- CSV FROM EXTERNAL LAB (5 records)
+InvoiceID,Source,DateOfService,PatientName,PatientID,DOB,Provider,Doctor,CPT,Desc,Qty,Billed,Allowed,InsurancePaid,Adjustment,PatientDue
+LAB-1001,LabXYZ,2026-04-11,Oliver N. Hayes,P-L001,1989-10-10,LabXYZ Diagnostics,Dr. Carla M. Velez,80053,Comprehensive metabolic panel,1,55.00,42.00,33.60,8.40,8.40
+LAB-1002,LabXYZ,2026-04-10,Sophia L. Moore,P-L002,1974-01-01,LabXYZ Diagnostics,Dr. Carla M. Velez,82565,Creatine kinase,1,40.00,30.00,24.00,6.00,6.00
+LAB-1003,QuestLab,2026-04-09,Henry B. Lowe,P-L003,1968-08-19,QuestLab Services,Dr. Carla M. Velez,88305,Pathology, gross and microscopic,1,220.00,165.00,132.00,33.00,33.00
+LAB-1004,QuestLab,2026-04-08,Isabella R. Fox,P-L004,2004-05-05,QuestLab Services,Dr. Carla M. Velez,80061,Lipid panel,1,65.00,50.00,40.00,10.00,10.00
+LAB-1005,PrecisionLabs,2026-04-07,Daniel K. Park,P-L005,1996-06-06,PrecisionLabs Inc,Dr. Carla M. Velez,84443,Thyroid stimulating hormone (TSH),1,48.00,36.00,28.80,7.20,7.20
+
+-- PIPE-DELIMITED KEY=VALUE FROM RADIOLOGY (5 records)
+SRC=RadNet|Invoice=RAD-2001|DOS=2026-03-30|Patient=Chloe D. Simmons|PID=P-R001|DOB=1997-07-21|Provider=RadNet Imaging|Doctor=Dr. Eric H. Morton, MD|CPT=71020|Desc=Chest x-ray 2 views|Qty=1|Billed=140.00|Allowed=104.00|Paid=83.20|Adj=20.80|Due=20.80
+SRC=RadNet|Invoice=RAD-2002|DOS=2026-03-29|Patient=Owen J. Blake|PID=P-R002|DOB=1981-11-11|Provider=RadNet Imaging|Doctor=Dr. Eric H. Morton, MD|CPT=72148|Desc=Lumbar spine MRI without contrast|Qty=1|Billed=1200.00|Allowed=900.00|Paid=720.00|Adj=180.00|Due=180.00
+SRC=ImagingPlus|Invoice=RAD-2003|DOS=2026-03-28|Patient=Zara N. Ali|PID=P-R003|DOB=1962-02-02|Provider=ImagingPlus|Doctor=Dr. Victor L. Chan, MD|CPT=73721|Desc=CT lower extremity without contrast|Qty=1|Billed=850.00|Allowed=638.00|Paid=510.40|Adj=127.60|Due=127.60
+SRC=ImagingPlus|Invoice=RAD-2004|DOS=2026-03-27|Patient=Noah W. Kim|PID=P-R004|DOB=2002-12-12|Provider=ImagingPlus|Doctor=Dr. Victor L. Chan, MD|CPT=70553|Desc=CT head without contrast|Qty=1|Billed=950.00|Allowed=712.00|Paid=569.60|Adj=142.40|Due=142.40
+SRC=NorthImage|Invoice=RAD-2005|DOS=2026-03-26|Patient=Lily S. Turner|PID=P-R005|DOB=1955-06-06|Provider=NorthImage Center|Doctor=Dr. Felicia A. Ortiz, MD|CPT=74177|Desc=CT abdomen/pelvis with contrast|Qty=1|Billed=1300.00|Allowed=975.00|Paid=780.00|Adj=195.00|Due=195.00
+
+-- TAB-SEPARATED FROM URGENT-CARE NETWORK (5 records)
+InvoiceID	Source	DOS	PatientName	PatientID	DOB	Provider	Doctor	CPT	Desc	Qty	Billed	Allowed	Paid	Adj	Due
+UC-3001	QuickCare	2026-02-20	Gabriel M. Scott	P-U001	1994-04-04	QuickCare Clinics	Dr. Hannah L. Price, MD	99203	Office visit, new patient	1	150.00	112.00	89.60	22.40	22.40
+UC-3002	QuickCare	2026-02-19	Mila O. Santos	P-U002	2010-09-09	QuickCare Clinics	Dr. Hannah L. Price, MD	90471	Immunization administration	1	40.00	30.00	24.00	6.00	6.00
+UC-3003	UrgentNet	2026-02-18	Sebastian R. Young	P-U003	1983-03-03	UrgentNet Services	Dr. Carl B. Hayes, DO	12001	Simple repair of superficial wound	1	200.00	150.00	120.00	30.00	30.00
+UC-3004	UrgentNet	2026-02-17	Penelope V. Hart	P-U004	1999-01-01	UrgentNet Services	Dr. Carl B. Hayes, DO	81002	Urinalysis non-automated	1	30.00	22.00	17.60	4.40	4.40
+UC-3005	NeighborhoodUC	2026-02-16	Evan L. Brooks	P-U005	1976-08-08	Neighborhood Urgent Care	Dr. Sylvia K. Moore, MD	87070	Bacterial culture	1	60.00	45.00	36.00	9.00	9.00
+
+===VARIANT_FORMATS_END===

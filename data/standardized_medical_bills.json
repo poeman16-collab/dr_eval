@@ -1,0 +1,651 @@
+[
+  {
+    "procedures": [
+      {
+        "cpt": "99213",
+        "icd10": "Z00.00",
+        "qty": 1,
+        "billedAmount": 120,
+        "allowedAmount": 95,
+        "insurancePayment": 76,
+        "adjustment": 19,
+        "patientResponsibility": 19
+      },
+      {
+        "cpt": "87070",
+        "icd10": "R68.89",
+        "qty": 1,
+        "billedAmount": 45,
+        "allowedAmount": 35,
+        "insurancePayment": 28,
+        "adjustment": 7,
+        "patientResponsibility": 7
+      }
+    ],
+    "totals": {
+      "billed": 165,
+      "allowed": 130,
+      "insurancepaid": 104,
+      "adjustments": 26,
+      "patientdue": 26
+    },
+    "invoiceId": "INV-0001",
+    "dateOfService": "2026-04-12",
+    "billingDate": "2026-04-15",
+    "patientName": "John A. Doe",
+    "patientId": "P-10001",
+    "dob": "1980-06-15",
+    "provider": "Northside Family Clinic",
+    "providerNPI": "1234567890",
+    "facility": "Northside Outpatient Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "71020",
+        "icd10": "J98.4",
+        "qty": 1,
+        "billedAmount": 150,
+        "allowedAmount": 110,
+        "insurancePayment": 88,
+        "adjustment": 22,
+        "patientResponsibility": 22
+      },
+      {
+        "cpt": "73030",
+        "icd10": "M75.100",
+        "qty": 1,
+        "billedAmount": 95,
+        "allowedAmount": 70,
+        "insurancePayment": 56,
+        "adjustment": 14,
+        "patientResponsibility": 14
+      }
+    ],
+    "totals": {
+      "billed": 245,
+      "allowed": 180,
+      "insurancepaid": 144,
+      "adjustments": 36,
+      "patientdue": 36
+    },
+    "invoiceId": "INV-0002",
+    "dateOfService": "2026-03-28",
+    "billingDate": "2026-04-02",
+    "patientName": "Maria L. Sanchez",
+    "patientId": "P-10002",
+    "dob": "1992-11-03",
+    "provider": "Lakeside Radiology",
+    "doctor": "Dr. Steven K. Park, MD",
+    "providerNPI": "9876543210",
+    "facility": "Lakeside Imaging Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "27447",
+        "icd10": "M17.11",
+        "qty": 1,
+        "billedAmount": 12000,
+        "allowedAmount": 8500,
+        "insurancePayment": 6800,
+        "adjustment": 1700,
+        "patientResponsibility": 800
+      },
+      {
+        "cpt": "67514",
+        "icd10": "M17.11",
+        "qty": 1,
+        "billedAmount": 150,
+        "allowedAmount": 110,
+        "insurancePayment": 88,
+        "adjustment": 22,
+        "patientResponsibility": 22
+      }
+    ],
+    "totals": {
+      "billed": 12150,
+      "allowed": 8610,
+      "insurancepaid": 6888,
+      "adjustments": 1722,
+      "patientdue": 822
+    },
+    "invoiceId": "INV-0003",
+    "dateOfService": "2026-02-10",
+    "billingDate": "2026-02-15",
+    "patientName": "Samuel T. Kim",
+    "patientId": "P-10003",
+    "dob": "1975-01-22",
+    "provider": "Central Surgical Associates",
+    "doctor": "Dr. Michelle A. Torres, MD",
+    "providerNPI": "5554443332",
+    "facility": "Central Ambulatory Surgery Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "99396",
+        "icd10": "Z00.129",
+        "qty": 1,
+        "billedAmount": 200,
+        "allowedAmount": 150,
+        "insurancePayment": 120,
+        "adjustment": 30,
+        "patientResponsibility": 30
+      }
+    ],
+    "totals": {
+      "billed": 200,
+      "allowed": 150,
+      "insurancepaid": 120,
+      "adjustments": 30,
+      "patientdue": 30
+    },
+    "invoiceId": "INV-0004",
+    "dateOfService": "2026-04-18",
+    "billingDate": "2026-04-20",
+    "patientName": "Olivia M. Park",
+    "patientId": "P-10004",
+    "dob": "1988-09-02",
+    "provider": "Westside Pediatrics",
+    "doctor": "Dr. Karen L. Nguyen, MD",
+    "providerNPI": "1029384756",
+    "facility": "Westside Clinic"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "93000",
+        "icd10": "I10",
+        "qty": 1,
+        "billedAmount": 50,
+        "allowedAmount": 40,
+        "insurancePayment": 32,
+        "adjustment": 8,
+        "patientResponsibility": 8
+      }
+    ],
+    "totals": {
+      "billed": 50,
+      "allowed": 40,
+      "insurancepaid": 32,
+      "adjustments": 8,
+      "patientdue": 8
+    },
+    "invoiceId": "INV-0005",
+    "dateOfService": "2026-04-05",
+    "billingDate": "2026-04-09",
+    "patientName": "Kevin B. O'Neill",
+    "patientId": "P-10005",
+    "dob": "1965-07-30",
+    "provider": "Downtown Cardiology",
+    "doctor": "Dr. Anthony R. Delgado, MD",
+    "providerNPI": "1112223334",
+    "facility": "Downtown Heart Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "58100",
+        "icd10": "N92.6",
+        "qty": 1,
+        "billedAmount": 220,
+        "allowedAmount": 165,
+        "insurancePayment": 132,
+        "adjustment": 33,
+        "patientResponsibility": 33
+      }
+    ],
+    "totals": {
+      "billed": 220,
+      "allowed": 165,
+      "insurancepaid": 132,
+      "adjustments": 33,
+      "patientdue": 33
+    },
+    "invoiceId": "INV-0006",
+    "dateOfService": "2026-03-15",
+    "billingDate": "2026-03-20",
+    "patientName": "Aisha R. Khan",
+    "patientId": "P-10006",
+    "dob": "1998-05-11",
+    "provider": "Uptown Women's Health",
+    "doctor": "Dr. Priya S. Mehta, MD",
+    "providerNPI": "2023344455",
+    "facility": "Uptown Clinic"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "95816",
+        "icd10": "G40.909",
+        "qty": 1,
+        "billedAmount": 400,
+        "allowedAmount": 300,
+        "insurancePayment": 240,
+        "adjustment": 60,
+        "patientResponsibility": 60
+      }
+    ],
+    "totals": {
+      "billed": 400,
+      "allowed": 300,
+      "insurancepaid": 240,
+      "adjustments": 60,
+      "patientdue": 60
+    },
+    "invoiceId": "INV-0007",
+    "dateOfService": "2026-03-02",
+    "billingDate": "2026-03-05",
+    "patientName": "Robert H. Lee",
+    "patientId": "P-10007",
+    "dob": "1958-12-12",
+    "provider": "Midtown Neurology",
+    "doctor": "Dr. Benjamin T. Cole, MD",
+    "providerNPI": "3034455566",
+    "facility": "Midtown Neurology Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "D0120",
+        "icd10": "K02.9",
+        "qty": 1,
+        "billedAmount": 75,
+        "allowedAmount": 60,
+        "insurancePayment": 48,
+        "adjustment": 12,
+        "patientResponsibility": 12
+      }
+    ],
+    "totals": {
+      "billed": 75,
+      "allowed": 60,
+      "insurancepaid": 48,
+      "adjustments": 12,
+      "patientdue": 12
+    },
+    "invoiceId": "INV-0008",
+    "dateOfService": "2026-02-22",
+    "billingDate": "2026-03-01",
+    "patientName": "Emily J. Rivera",
+    "patientId": "P-10008",
+    "dob": "2001-04-18",
+    "provider": "Bright Smile Dental",
+    "doctor": "Dr. Rachel F. Kim, DDS",
+    "providerNPI": "4142434445",
+    "facility": "Bright Smile Dental Office"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "95117",
+        "icd10": "J30.9",
+        "qty": 1,
+        "billedAmount": 35,
+        "allowedAmount": 25,
+        "insurancePayment": 20,
+        "adjustment": 5,
+        "patientResponsibility": 5
+      }
+    ],
+    "totals": {
+      "billed": 35,
+      "allowed": 25,
+      "insurancepaid": 20,
+      "adjustments": 5,
+      "patientdue": 5
+    },
+    "invoiceId": "INV-0009",
+    "dateOfService": "2026-01-30",
+    "billingDate": "2026-02-02",
+    "patientName": "Marcus D. Brown",
+    "patientId": "P-10009",
+    "dob": "1970-10-09",
+    "provider": "Eastside Urgent Care",
+    "doctor": "Dr. David L. Huang, MD",
+    "providerNPI": "5152535456",
+    "facility": "Eastside Urgent Care"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "97110",
+        "icd10": "M54.5",
+        "qty": 2,
+        "billedAmount": 120,
+        "allowedAmount": 90,
+        "insurancePayment": 72,
+        "adjustment": 18,
+        "patientResponsibility": 18
+      }
+    ],
+    "totals": {
+      "billed": 120,
+      "allowed": 90,
+      "insurancepaid": 72,
+      "adjustments": 18,
+      "patientdue": 18
+    },
+    "invoiceId": "INV-0010",
+    "dateOfService": "2026-01-12",
+    "billingDate": "2026-01-15",
+    "patientName": "Hannah S. Green",
+    "patientId": "P-10010",
+    "dob": "1985-02-27",
+    "provider": "Valley Physical Therapy",
+    "doctor": "Dr. Mark W. Allen, PT, DPT",
+    "providerNPI": "6162636465",
+    "facility": "Valley PT"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "96413",
+        "icd10": "C50.919",
+        "qty": 1,
+        "billedAmount": 350,
+        "allowedAmount": 260,
+        "insurancePayment": 208,
+        "adjustment": 52,
+        "patientResponsibility": 52
+      }
+    ],
+    "totals": {
+      "billed": 350,
+      "allowed": 260,
+      "insurancepaid": 208,
+      "adjustments": 52,
+      "patientdue": 52
+    },
+    "invoiceId": "INV-0011",
+    "dateOfService": "2025-12-20",
+    "billingDate": "2026-01-02",
+    "patientName": "Thomas G. Wright",
+    "patientId": "P-10011",
+    "dob": "1949-08-05",
+    "provider": "Northside Oncology",
+    "doctor": "Dr. Susan E. Park, MD",
+    "providerNPI": "7172737475",
+    "facility": "Northside Cancer Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "92014",
+        "icd10": "H52.4",
+        "qty": 1,
+        "billedAmount": 150,
+        "allowedAmount": 110,
+        "insurancePayment": 88,
+        "adjustment": 22,
+        "patientResponsibility": 22
+      }
+    ],
+    "totals": {
+      "billed": 150,
+      "allowed": 110,
+      "insurancepaid": 88,
+      "adjustments": 22,
+      "patientdue": 22
+    },
+    "invoiceId": "INV-0012",
+    "dateOfService": "2025-11-11",
+    "billingDate": "2025-11-15",
+    "patientName": "Zoe K. Patel",
+    "patientId": "P-10012",
+    "dob": "1995-06-07",
+    "provider": "Downtown Ophthalmology",
+    "doctor": "Dr. Omar N. Farah, MD",
+    "providerNPI": "8182838485",
+    "facility": "Downtown Eye Care"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "20550",
+        "icd10": "M77.9",
+        "qty": 1,
+        "billedAmount": 85,
+        "allowedAmount": 65,
+        "insurancePayment": 52,
+        "adjustment": 13,
+        "patientResponsibility": 13
+      }
+    ],
+    "totals": {
+      "billed": 85,
+      "allowed": 65,
+      "insurancepaid": 52,
+      "adjustments": 13,
+      "patientdue": 13
+    },
+    "invoiceId": "INV-0013",
+    "dateOfService": "2025-10-05",
+    "billingDate": "2025-10-10",
+    "patientName": "Liam P. O'Brien",
+    "patientId": "P-10013",
+    "dob": "2003-03-03",
+    "provider": "Summit Orthopedics",
+    "doctor": "Dr. Laura K. Jensen, MD",
+    "providerNPI": "9192939495",
+    "facility": "Summit Ortho Clinic"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "80053",
+        "icd10": "E11.9",
+        "qty": 1,
+        "billedAmount": 60,
+        "allowedAmount": 45,
+        "insurancePayment": 36,
+        "adjustment": 9,
+        "patientResponsibility": 9
+      }
+    ],
+    "totals": {
+      "billed": 60,
+      "allowed": 45,
+      "insurancepaid": 36,
+      "adjustments": 9,
+      "patientdue": 9
+    },
+    "invoiceId": "INV-0014",
+    "dateOfService": "2025-09-18",
+    "billingDate": "2025-09-22",
+    "patientName": "Grace Y. Lin",
+    "patientId": "P-10014",
+    "dob": "1990-01-19",
+    "provider": "Green Valley Labs",
+    "doctor": "Dr. Eric M. Zhao, PhD",
+    "providerNPI": "1011121314",
+    "facility": "Green Valley Lab Services"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "31231",
+        "icd10": "J32.9",
+        "qty": 1,
+        "billedAmount": 275,
+        "allowedAmount": 210,
+        "insurancePayment": 168,
+        "adjustment": 42,
+        "patientResponsibility": 42
+      }
+    ],
+    "totals": {
+      "billed": 275,
+      "allowed": 210,
+      "insurancepaid": 168,
+      "adjustments": 42,
+      "patientdue": 42
+    },
+    "invoiceId": "INV-0015",
+    "dateOfService": "2025-08-12",
+    "billingDate": "2025-08-18",
+    "patientName": "Noah R. Silva",
+    "patientId": "P-10015",
+    "dob": "1982-04-04",
+    "provider": "Harbor ENT",
+    "doctor": "Dr. Nicole A. Romero, MD",
+    "providerNPI": "1516171819",
+    "facility": "Harbor ENT Clinic"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "95004",
+        "icd10": "T78.40XA",
+        "qty": 1,
+        "billedAmount": 60,
+        "allowedAmount": 45,
+        "insurancePayment": 36,
+        "adjustment": 9,
+        "patientResponsibility": 9
+      }
+    ],
+    "totals": {
+      "billed": 60,
+      "allowed": 45,
+      "insurancepaid": 36,
+      "adjustments": 9,
+      "patientdue": 9
+    },
+    "invoiceId": "INV-0016",
+    "dateOfService": "2025-07-01",
+    "billingDate": "2025-07-06",
+    "patientName": "Isabella N. Rossi",
+    "patientId": "P-10016",
+    "dob": "2006-05-21",
+    "provider": "Children's Allergy Center",
+    "doctor": "Dr. Gregory P. Stone, MD",
+    "providerNPI": "2021222324",
+    "facility": "Children's Health"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "74177",
+        "icd10": "K35.80",
+        "qty": 1,
+        "billedAmount": 1200,
+        "allowedAmount": 900,
+        "insurancePayment": 720,
+        "adjustment": 180,
+        "patientResponsibility": 180
+      }
+    ],
+    "totals": {
+      "billed": 1200,
+      "allowed": 900,
+      "insurancepaid": 720,
+      "adjustments": 180,
+      "patientdue": 180
+    },
+    "invoiceId": "INV-0017",
+    "dateOfService": "2025-06-14",
+    "billingDate": "2025-06-18",
+    "patientName": "Elijah V. Martinez",
+    "patientId": "P-10017",
+    "dob": "1999-09-29",
+    "provider": "Riverside Imaging",
+    "doctor": "Dr. Angela S. Brooks, MD",
+    "providerNPI": "2526272829",
+    "facility": "Riverside Imaging Center"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "11102",
+        "icd10": "L82.0",
+        "qty": 1,
+        "billedAmount": 150,
+        "allowedAmount": 115,
+        "insurancePayment": 92,
+        "adjustment": 23,
+        "patientResponsibility": 23
+      }
+    ],
+    "totals": {
+      "billed": 150,
+      "allowed": 115,
+      "insurancepaid": 92,
+      "adjustments": 23,
+      "patientdue": 23
+    },
+    "invoiceId": "INV-0018",
+    "dateOfService": "2025-05-03",
+    "billingDate": "2025-05-10",
+    "patientName": "Sophia Q. Nguyen",
+    "patientId": "P-10018",
+    "dob": "1978-11-30",
+    "provider": "Northern Dermatology",
+    "doctor": "Dr. Fiona L. McCarthy, MD",
+    "providerNPI": "3031323334",
+    "facility": "Northern Skin Clinic"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "45378",
+        "icd10": "K57.30",
+        "qty": 1,
+        "billedAmount": 2200,
+        "allowedAmount": 1650,
+        "insurancePayment": 1320,
+        "adjustment": 330,
+        "patientResponsibility": 330
+      }
+    ],
+    "totals": {
+      "billed": 2200,
+      "allowed": 1650,
+      "insurancepaid": 1320,
+      "adjustments": 330,
+      "patientdue": 330
+    },
+    "invoiceId": "INV-0019",
+    "dateOfService": "2025-04-20",
+    "billingDate": "2025-04-25",
+    "patientName": "William J. Carter",
+    "patientId": "P-10019",
+    "dob": "1960-02-02",
+    "provider": "Harbor Endoscopy",
+    "doctor": "Dr. Peter J. Sullivan, MD",
+    "providerNPI": "3536373839",
+    "facility": "Harbor ASC"
+  },
+  {
+    "procedures": [
+      {
+        "cpt": "96372",
+        "icd10": "B34.9",
+        "qty": 1,
+        "billedAmount": 60,
+        "allowedAmount": 45,
+        "insurancePayment": 36,
+        "adjustment": 9,
+        "patientResponsibility": 9
+      }
+    ],
+    "totals": {
+      "billed": 60,
+      "allowed": 45,
+      "insurancepaid": 36,
+      "adjustments": 9,
+      "patientdue": 9
+    },
+    "invoiceId": "INV-0020",
+    "dateOfService": "2025-03-01",
+    "billingDate": "2025-03-05",
+    "patientName": "Ava L. Johnson",
+    "patientId": "P-10020",
+    "dob": "1987-12-01",
+    "provider": "Pediatric Urgent Care",
+    "doctor": "Dr. Hannah R. Ortega, MD",
+    "providerNPI": "4041424344",
+    "facility": "Pediatric Urgent Care Center"
+  }
+]

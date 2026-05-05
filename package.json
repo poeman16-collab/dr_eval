@@ -1,0 +1,24 @@
+{
+	"name": "dr_eval",
+	"version": "0.1.0",
+	"private": true,
+	"main": "dist/index.js",
+	"types": "dist/index.d.ts",
+	"scripts": {
+		"build": "tsc -p tsconfig.json",
+		"start": "node dist/index.js",
+		"dev": "ts-node src/index.ts",
+		"convert": "ts-node src/convert.ts",
+		"call-openai": "ts-node src/call_openai.ts",
+		"debug": "node --inspect-brk -r ts-node/register src/convert.ts",
+		"clean": "rimraf dist"
+	},
+	"devDependencies": {
+		"typescript": "^5.1.6",
+		"ts-node": "^10.9.1",
+		"rimraf": "^5.0.0"
+	},
+	"dependencies": {
+		"openai": "^4.6.0"
+	}
+}
